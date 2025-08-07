@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="author" content="Naresh Magatham">
+  <title>HealthTrack Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h1>Nakshatra Hostpital's</h1>
+        <h2>HealthTrack</h2>
+      <nav>
+        <a href="#meetrics"><i class="fas fa-chart-line"></i> Overview</a>
+        <a href="#appoints"><i class="fas fa-calendar-check"></i> Appointments</a>
+        <a href="#prescriptions"><i class="fas fa-pills"></i> Prescriptions</a>
+        <a href="#reports"><i class="fas fa-file-medical"></i> Reports</a>
+        <a href="#set"><i class="fas fa-cog"></i>Settings</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <div class="profile">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.W_aW-7OvbD57mNPwuGpoFAHaJP?pid=Api&P=0&h=220" alt="Profile" class="profile-img" />
+          <div>
+            <h4>Neron</h4>
+            <p>Patient ID: NKPT250722</p>
+          </div>
+        </div>
+        <div class="notification-container">
+  <i class="fas fa-bell" id="notificationIcon"></i>
+  <div class="notification-panel" id="notificationPanel">
+    <h4>Notifications</h4>
+    <ul>
+      <li>Your appointment with Dr. James is confirmed for Aug 10.</li>
+      <li>New prescription added by your doctor.</li>
+      <li>Your next checkup is scheduled in 5 days.</li>
+    </ul>
+  </div>
+</div>
+
+      </header>
+<section class="profile-section">
+  <h2>Patient Profile</h2>
+  <div class="info-grid">
+    <div><strong>Full Name:</strong> Neron Vistivin</div>
+    <div><strong>Age:</strong> 25</div>
+    <div><strong>Gender:</strong> Male</div>
+    <div><strong>Email:</strong> neronvistivin@gmail.com</div>
+    <div><strong>Phone:</strong> +91 9876543210</div>
+    <div><strong>Address:</strong> St. Martin Rd, Kalamandir Chowk, Bandra West, Mumbai 400050</div>
+    <div><strong>Doctor Assigned:</strong> Dr. Christian James</div>
+    <div><strong>Marital Status:</strong> Single</div>
+    <div><strong>Proffession:</strong> Software Developer</div>
+    <div><strong>Guardian Name:</strong> Victoria Vistivin (Mother)</div>
+    <div><strong>Emergency Contact:</strong> +91 9123456780</div>
+  </div>
+</section>
+      
+      <section class="metrics" id="meetrics">
+        <div class="card">
+          <i class="fas fa-heartbeat"></i>
+          <h3>Heart Rate</h3>
+          <p>76 bpm</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-tachometer-alt"></i>
+          <h3>Blood Pressure</h3>
+          <p>120/80 mmHg</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-lungs"></i>
+          <h3>Oxygen Level</h3>
+          <p>98%</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-weight"></i>
+          <h3>BMI</h3>
+          <p>23.5</p>
+        </div>
+         <div class="card">
+  <i class="fas fa-tint"></i>
+  <h3>Blood Group</h3>
+  <p>O+</p>
+</div>
+<div class="card">
+  <i class="fas fa-syringe"></i>
+  <h3>Blood Sugar</h3>
+  <p>95 mg/dL</p>
+</div>
+<div class="card">
+  <i class="fas fa-eye"></i>
+  <h3>Eye Sight</h3>
+  <p>6/6</p>
+</div>
+<div class="card">
+  <i class="fas fa-ruler-vertical"></i>
+  <h3>Height</h3>
+  <p>175 cm</p>
+</div>
+
+<div class="card">
+  <i class="fas fa-weight-hanging"></i>
+  <h3>Weight</h3>
+  <p>68 kg</p>
+</div>
+
+<div class="card">
+  <i class="fas fa-brain"></i>
+  <h3>Mental Stability</h3>
+  <p>Stable</p>
+  <span class="tag normal">Normal</span>
+</div>
+<div class="card">
+  <div class="card-icon">
+    <i class="fas fa-vials"></i>
+  </div>
+  <h3>Additional Services</h3>
+  <p>Get access to lab tests, mental wellness programs, diet plans, and more.</p>
+</div>
+      </section>
+
+    <section class="emotional-health">
+  <h2>Emotional Well-being</h2>
+  <div class="meter-container">
+    <label for="stress">Stress Level:</label>
+    <div class="meter">
+      <div class="fill" style="width: 30%; background-color: #2ecc71;"></div>
+    </div>
+    <p class="status-label">Feeling Calm</p>
+  </div>
+  <div class="mood-state">
+    <label>Mood:</label>
+    <div class="emoji">NORMAL</div>
+  </div>
+  
+</section>
+
+      <section class="appointments" id="appoints">
+        <h2>Appointments</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Appointment ID</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Doctor</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+                <td>AP1276</td>
+              <td>2025-08-10</td>
+              <td>10:30 AM</td>
+              <td>Dr. Christian James</td>
+              <td>Upcoming</td>
+            </tr>
+            <tr>
+                <td>AP4567</td>
+              <td>2025-07-28</td>
+              <td>2:00 PM</td>
+              <td>Dr. Cosmo Johnson</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+<section id="reports" class="report-section">
+  <h2>Medical Report</h2>
+
+  <div class="report-card">
+    <h3>Diagnosis: Jock Itch (Tinea Cruris)</h3>
+    <p><strong>Doctor's Observation:</strong> The infection appears to be widespread, with signs of redness, irritation, and itching. Patient reports high discomfort, especially in warm and humid conditions.</p>
+
+    <h4>Symptoms Observed:</h4>
+    <ul>
+      <li>Persistent itching in groin area</li>
+      <li>Red, ring-shaped rashes</li>
+      <li>Flaky or cracked skin</li>
+      <li>Burning sensation during movement</li>
+      <li>Unpleasant odor from affected area</li>
+    </ul>
+
+    <h4>Doctor's Notes:</h4>
+    <p>
+      Jock itch is a fungal infection caused by dermatophytes, usually due to excessive sweating and lack of ventilation in the groin area. It spreads easily through skin contact or contaminated clothing. Proper hygiene and topical antifungal treatments are essential for relief and recovery.
+    </p>
+
+    <p>
+      The patient is advised to maintain dry skin, avoid tight clothing, and apply prescribed medication regularly. Follow-up consultation is scheduled in 10 days to monitor healing progress.
+    </p>
+
+    <a href="#prescriptions" class="prescription-link">View Prescription</a>
+  </div>
+</section>
+
+     <section id="prescriptions" class="prescription-section">
+  <h2>Prescription</h2>
+
+  <div class="prescription-table-wrapper">
+    <table class="prescription-table">
+      <thead>
+        <tr>
+          <th>Medicine Name</th>
+          <th>Dosage</th>
+          <th>Duration</th>
+          <th>Usage Instructions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Clotrimazole Cream 1%</td>
+          <td>Apply twice daily</td>
+          <td>2 weeks</td>
+          <td>Clean & dry area before application</td>
+        </tr>
+        <tr>
+          <td>Fluconazole 150mg</td>
+          <td>1 tablet per week</td>
+          <td>3 weeks</td>
+          <td>Oral antifungal, after food</td>
+        </tr>
+        <tr>
+          <td>Levocetirizine 5mg</td>
+          <td>Once at night</td>
+          <td>7 days</td>
+          <td>To reduce itching & allergy</td>
+        </tr>
+        <tr>
+          <td>Clotrimazole Dusting Powder</td>
+          <td>Use in morning</td>
+          <td>3 weeks</td>
+          <td>After bathing, keep area dry</td>
+        </tr>
+        <tr>
+          <td>Zinc Oxide Cream</td>
+          <td>Apply as needed</td>
+          <td>Optional</td>
+          <td>For soothing skin irritation</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <section class="diet-plan-section">
+  <h2>Diet Plan</h2>
+  <div class="diet-table-wrapper">
+    <table class="diet-table">
+      <thead>
+        <tr>
+          <th>Meal Time</th>
+          <th>Recommended Food</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Morning (7-8 AM)</td>
+          <td>Warm water with lemon, soaked almonds, multigrain toast</td>
+          <td>Boosts digestion and immunity</td>
+        </tr>
+        <tr>
+          <td>Breakfast (9 AM)</td>
+          <td>Oats with fruits, boiled eggs, green tea</td>
+          <td>Light & anti-inflammatory foods</td>
+        </tr>
+        <tr>
+          <td>Lunch (1 PM)</td>
+          <td>Brown rice, dal, steamed veggies, curd</td>
+          <td>Avoid spicy, oily food</td>
+        </tr>
+        <tr>
+          <td>Evening Snack (4-5 PM)</td>
+          <td>Fruit bowl, herbal tea</td>
+          <td>No sugar-heavy snacks</td>
+        </tr>
+        <tr>
+          <td>Dinner (7-8 PM)</td>
+          <td>Chapati, boiled veggies, turmeric milk</td>
+          <td>Light meal before bed</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+  <p class="followup-note"><strong>Follow-up:</strong> If Infected Area is not controlled after 10 days consulting Doctor is Adviced.</p>
+</section>
+
+  <form id="set" class="settings-form">
+     <h3>Settings</h3>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+    <label for="address">Address:</label>
+    <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+    <label for="appointment-date">Date:</label>
+    <input type="date" id="appointment-date" name="appointment-date" required>
+    <label for="appointment-time">Time:</label>
+    <input type="time" id="appointment-time" name="appointment-time" required>
+    <label for="appointment-reason">Reason:</label>
+    <textarea id="appointment-reason" name="appointment-reason" placeholder="Why are you visiting?" required></textarea>
+    <button type="submit">Book</button>
+  </form>
+</section>
+<footer class="site-footer">
+  <p>Designed and Developed by <strong>Naresh Magatham</strong></p>
+</footer>
+
+    </main>
+    <script>
+  const icon = document.getElementById('notificationIcon');
+  const panel = document.getElementById('notificationPanel');
+
+  icon.addEventListener('click', () => {
+    panel.style.display = panel.style.display === 'block' ? 'none' : 'block';
+  });
+
+  window.addEventListener('click', function (e) {
+    if (!icon.contains(e.target) && !panel.contains(e.target)) {
+      panel.style.display = 'none';
+    }
+  });
+</script>
+
+  </div>
+</body>
+</html>

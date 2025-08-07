@@ -1,0 +1,539 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4fefe;
+  color: #333;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background-color: #018888;
+  color: white;
+  padding: 2rem 1rem;
+  width: 220px;
+  overflow-y: auto;  
+}
+@media screen and (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .main-content {
+    margin-left: 0;
+    margin-top: 80px; 
+  }
+}
+
+.sidebar h1{
+  text-align: center;
+  font-size: 20px;
+}
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 20px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 1rem 0;
+  padding: 0.5rem;
+  transition: background 0.3s;
+}
+
+.sidebar nav a i {
+  margin-right: 10px;
+}
+
+.sidebar nav a:hover {
+  background: #007373;
+  border-radius: 5px;
+}
+
+
+.main {
+  padding: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+}
+
+.profile img {
+  border-radius: 50%;
+  margin-right: 1rem;
+}
+
+.notification {
+  font-size: 1.5rem;
+  color: #007373;
+}
+
+/* Health Metrics */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card i {
+  font-size: 2rem;
+  color: teal;
+  margin-bottom: 0.5rem;
+}
+
+/* Appointments */
+.appointments {
+  margin-bottom: 2rem;
+}
+
+.appointments table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.appointments th, .appointments td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.appointments th {
+  background-color: #e0f7f7;
+}
+
+/* Prescriptions */
+.prescriptions ul {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  list-style-type: square;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Profile */
+.profile-section .info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    text-align: center;
+  }
+
+  .sidebar nav a {
+    display: inline-block;
+    margin: 0.5rem;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+    .notification-container {
+    display: none;
+     opacity: 0;
+    pointer-events: none;
+  }
+}
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.emotional-health {
+  background: #fff;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.emotional-health h2 {
+  margin-bottom: 1rem;
+  color: #004d4d;
+}
+
+.meter-container {
+  margin-bottom: 1rem;
+}
+
+.meter {
+  background: #e0e0e0;
+  border-radius: 20px;
+  height: 20px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.status-label {
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #2ecc71;
+}
+
+.mood-state {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.emoji {
+  font-size: 2rem;
+  margin-top: 0.5rem;
+}
+
+.journal-link {
+  margin-top: 1rem;
+}
+
+.btn-journal {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007373;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-journal:hover {
+  background-color: #005f5f;
+}
+.profile-img{
+    width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #007373;
+}
+.report-section {
+  margin-top: 40px;
+  padding: 20px;
+}
+
+.report-card {
+  background-color: #f4fefe;
+  border: 1px solid #b6e1dd;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 128, 128, 0.1);
+  padding: 25px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.report-card h3 {
+  color: #006d77;
+  margin-bottom: 10px;
+}
+
+.report-card ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.prescription-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.prescription-link:hover {
+  color: #004f99;
+  text-decoration: underline;
+}
+.prescription-section {
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.prescription-table-wrapper {
+  overflow-x: auto;
+}
+
+.prescription-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.prescription-table th,
+.prescription-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.prescription-table th {
+  background-color: #d0f0f2;
+  color: #003b4f;
+  font-weight: 600;
+}
+
+.prescription-table tr:hover {
+  background-color: #f1fafa;
+}
+
+.followup-note {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #006c6c;
+}
+.settings-section {
+  padding: 30px;
+  background: #f9fbff;
+  border-radius: 10px;
+  margin-top: 40px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+}
+
+.settings-form label {
+  font-weight: 600;
+  color: #003545;
+}
+
+.settings-form input,
+.settings-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  resize: vertical;
+}
+
+.settings-form button {
+  padding: 12px;
+  background-color: #0099cc;
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.settings-form button:hover {
+  background-color: #0077a5;
+}
+.profile-section {
+  background-color: #f8fcfc;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 128, 128, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.profile-section h2 {
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  color: #006666;
+  border-bottom: 2px solid #b2dfdb;
+  padding-bottom: 5px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.info-grid div {
+  background-color: #e0f7fa;
+  padding: 12px 15px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.05);
+  font-size: 15px;
+  color: #004d4d;
+  transition: background-color 0.3s ease;
+}
+
+.info-grid div:hover {
+  background-color: #b2ebf2;
+}
+.diet-plan-section {
+  background-color: #f1fdfd;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 150, 136, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.diet-plan-section h2 {
+  font-size: 1.8rem;
+  color: #00796b;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #80cbc4;
+  padding-bottom: 5px;
+}
+
+.diet-table-wrapper {
+  overflow-x: auto;
+}
+
+.diet-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diet-table th,
+.diet-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #b2dfdb;
+}
+
+.diet-table th {
+  background-color: #b2ebf2;
+  color: #004d40;
+}
+
+.diet-table tr:nth-child(even) {
+  background-color: #e0f7fa;
+}
+.notification-container {
+  position: relative;
+  display: inline-block;
+}
+
+#notificationIcon {
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+#notificationIcon:hover {
+  color: #007bff;
+}
+
+.notification-panel {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  width: 300px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  padding: 15px;
+  display: none;
+  z-index: 999;
+}
+
+.notification-panel h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #009688;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.notification-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notification-panel li {
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f1f1f1;
+}
+.site-footer {
+  background-color: #1e1e2f;
+  color: #f0f0f0;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+}
+
+.site-footer strong {
+  color: #00ffd1;
+  font-weight: 600;
+}
